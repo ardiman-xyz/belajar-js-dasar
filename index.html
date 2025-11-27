@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<head>
+    <title>Document</title>
+</head>
+<body>
+
+  <h1>Nama</h1>
+  <input type="text" id="inputNama" placeholder="Masukkan email">
+  <input type="text" id="inputPassword" placeholder="Masukkan password">
+  <button id="buttonSaya">klik saya</button>
+  <p id="hasil"></p>
+  <p id="hasil2"></p>
+    
+</body>
+
+<script>
+    const button = document.getElementById("buttonSaya");
+
+    const inputNama = document.getElementById("inputNama");
+    const hasil = document.getElementById("hasil");
+
+    button.addEventListener("click", function () {
+       hasil.textContent = inputNama.value;
+    });
+
+
+</script>
+
+</html>
